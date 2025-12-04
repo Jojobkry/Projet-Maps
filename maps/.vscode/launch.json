@@ -1,0 +1,12 @@
+{
+   
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "msedge",
+            "request": "launch",
+            "name": "Open carte.html",
+            "file": "c:\\Users\\Keith ASSADJI\\Desktop\\map projet\\maps\\maps\\templates\\maps\\carte.html"
+        }
+    ]
+}
